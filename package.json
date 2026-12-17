@@ -1,0 +1,24 @@
+{
+  "name": "week-26-docker-compose-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build":"tsc -b",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@prisma/client": "^7.10.1",
+    "@types/express": "^5.0.6",
+    "express": "^5.3.0",
+    "prisma": "^8.0.0-rc.43",
+    "typescript": "^7.0.2"
+  },
+  "devDependencies": {
+    "@prisma/prisma7": "^7.10.1"
+  }
+}
